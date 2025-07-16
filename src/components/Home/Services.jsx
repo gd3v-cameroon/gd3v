@@ -4,17 +4,16 @@ import ServiceCard from "./ServiceCard";
 import internsCam from "../../assets/internsCam.png";
 import web from "../../assets/web.png";
 import aiGirl from "../../assets/AiFemale.png";
-import { useTranslation } from "react-i18next";
+import {useTranslation} from "react-i18next";
 const Services = () => {
-
-  const {t} = useTranslation()
+  const {t} = useTranslation();
 
   const data = [
     {
       id: 1,
       title: t("mobileDev"),
-      description: t("atGdevWeBuild"),
-        // "At gdev, we build powerful, user-friendly mobile apps for iOS and Android. Our team focuses on performance, sleek design, and features that make a difference — turning ideas into seamless digital experiences.",
+      description: t("atgdevWeBuild"),
+      // "At gdev, we build powerful, user-friendly mobile apps for iOS and Android. Our team focuses on performance, sleek design, and features that make a difference — turning ideas into seamless digital experiences.",
       image: internsCam,
     },
 
@@ -22,7 +21,7 @@ const Services = () => {
       id: 2,
       title: t("webDev"),
       description: t("weCreateFast"),
-        // "We create fast, responsive web solutions tailored to your needs. Our developers and designers work together to build platforms that are visually stunning, scalable, and optimized for performance.",
+      // "We create fast, responsive web solutions tailored to your needs. Our developers and designers work together to build platforms that are visually stunning, scalable, and optimized for performance.",
       image: web,
     },
 
@@ -30,7 +29,7 @@ const Services = () => {
       id: 3,
       title: t("artificialIntelligence"),
       description: t("transformYourBusiness"),
-        // "Transform your business with AI-driven solutions built by GDev. We design intelligent systems that automate workflows, analyze data, and deliver personalized experiences — unlocking new possibilities.",
+      // "Transform your business with AI-driven solutions built by gdev. We design intelligent systems that automate workflows, analyze data, and deliver personalized experiences — unlocking new possibilities.",
       image: aiGirl,
     },
   ];
@@ -40,7 +39,7 @@ const Services = () => {
         className="container"
         style={{
           background:
-            "radial-gradient(circle, rgba(26,47,62,1) 0%, rgba(3,1,28,1) 40%, rgba(3,1,28,1) 100%)",
+            "radial-gradient(circle, rgba(26,47,62,1) 0%, rgba(3,1,28,1) 40%, rgba(0, 0, 0, 1) 100%)",
         }}
         data-aos="fade-right"
         data-aos-duration="3000"

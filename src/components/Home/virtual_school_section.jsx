@@ -40,7 +40,7 @@ const VirtualSchoolSection = () => {
           className="h-100 mx-5 br-4 p-5 position-relative tablet-mx-0 tablet-px-3 ipad-mx-0 ipad-px-3 mobile-mx-0 mobile-px-3 ipad-height-400"
           style={{
             background:
-              "radial-gradient(circle at top,rgb(38, 62, 82),rgb(17, 30, 49), #000000)",
+              "radial-gradient(circle at top,rgb(38, 62, 82),rgba(9, 17, 29, 1), #000000)",
           }}
           data-aos="fade-left"
           data-aos-duration="3000"

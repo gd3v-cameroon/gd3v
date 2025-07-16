@@ -23,7 +23,6 @@ export default function ContactUsForm() {
                 gdev_props='{"name":"nom","type":"text", "minWord": "2"}'
               />
             </div>
-            
           </div>
 
           <div className="gdev-field-wrapper flex-grow-1  flex-shrink-0">
@@ -38,7 +37,6 @@ export default function ContactUsForm() {
                 gdev_props='{"name":"mail","type":"password", "securityLevel": "s3"}'
               />
             </div>
-            
           </div>
         </div>
 
@@ -103,7 +101,10 @@ export default function ContactUsForm() {
         </div>
 
         <div className="mt-3 d-flex justify-content-center">
-          <button type="submit" className="btn lift-3 btn-primary px-4 rounded-pill">
+          <button
+            type="submit"
+            className="btn lift-3 btn-primary px-4 rounded-pill"
+          >
             Envoyer ma demande
           </button>
         </div>

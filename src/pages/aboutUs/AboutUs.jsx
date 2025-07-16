@@ -4,7 +4,7 @@ import Space from "../../components/common/space";
 import Footer from "../../components/common/footer";
 import Services from "../../components/Home/Services";
 import VirtualSchoolSection from "../../components/Home/virtual_school_section";
-import GdevFormValidatorSection from "../../components/Home/form_validator_section";
+import gdevFormValidatorSection from "../../components/Home/form_validator_section";
 import Features from "../../components/Home/Features";
 import Section1 from "../../components/about/Section1";
 import ContactUsForm from "../../components/contactUs/ContactUsForm";

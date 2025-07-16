@@ -1,9 +1,9 @@
 import React from "react";
 import sampleCode from "../../assets/gd_form_validator_code.png";
-import { useTranslation } from "react-i18next";
-import { formvalidatorDocumentationURL } from "../../config";
+import {useTranslation} from "react-i18next";
+import {formvalidatorDocumentationURL} from "../../config";
 const GdevFormValidatorSection = () => {
-  const {t}= useTranslation()
+  const {t} = useTranslation();
   return (
     <>
       <section className="w-100 ">
@@ -20,8 +20,8 @@ const GdevFormValidatorSection = () => {
               </span>
             </div>
             <h1 className="display-4 mb-4" style={{fontWeight: "900"}}>
-            {t("effortless")}
-            <br />
+              {t("effortless")}
+              <br />
               <span style={{color: "#3399FF"}}>{t("formValidation")}</span>
               <br />
               {t("withNoJavascript")}

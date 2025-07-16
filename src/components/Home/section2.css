@@ -1,40 +1,12 @@
 #section2 {
-  background-color: #03011c;
   height: fit-content;
-  padding: 30px;
 }
 
-#section2-1 {
-  min-height: 400px;
-  position: relative;
-  padding: 10px;
-  background-color: transparent;
-  margin-top: 70px;
-  background-color: transparent;
-}
 
-#section2-1 svg {
-  position: absolute;
-  height: 400px;
-  float: right;
-  right: 50px;
-  opacity: 0;
-  z-index: 2;
-}
 
-#section2-1 #section2-1-text-area {
-  position: absolute;
 
-  top: 50%;
-  left: 100px;
-  transform: translate(-30px, -50%);
-  color: white !important;
 
-  background-color: transparent !important;
-  z-index: 100;
-}
-
-#section2-1-text-area h1 {
+#section2-1-text-area h2 {
   background: linear-gradient(
     to right,
     rgb(0, 200, 255),
@@ -46,29 +18,6 @@
   color: transparent;
 }
 
-#section2-2 {
-  height: auto;
-  margin: 0 100px;
-  position: relative;
-  background-color: transparent !important;
-  display: flex;
-  flex-direction: row;
-  gap: 40px;
-}
-
-#section2-2-image {
-  position: absolute;
-  z-index: 0;
-  top: 20%;
-  float: right;
-  right: 0;
-}
-
-#section2-2-image img {
-  height: 700px;
-  width: 700px;
-  border-radius: 50%;
-}
 
 #indicator {
   height: 100%;

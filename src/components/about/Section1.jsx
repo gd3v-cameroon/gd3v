@@ -37,7 +37,7 @@ const Section1 = () => {
             data-aos-delay="100"
             data-aos-once="true"
           >
-            At Gdev, we turn your ideas into digital realities. From platforms
+            At gdev, we turn your ideas into digital realities. From platforms
             to smart tools, we build seamless, high-performance solutions with
             you every step of the way.
           </p>

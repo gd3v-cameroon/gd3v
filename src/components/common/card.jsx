@@ -1,9 +1,9 @@
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
 import style from "./card.module.css";
-import { Link } from "react-router-dom";
+import {Link} from "react-router-dom";
 import AOS from "aos";
 import "aos/dist/aos.css";
-import { useEffect } from "react";
+import {useEffect} from "react";
 
 export default function CardView(props) {
   useEffect(() => {
@@ -16,7 +16,7 @@ export default function CardView(props) {
       className={`${style.cardHolder} ${
         props.reverse ? style.invertedCardHolder : ""
       }`}
-      style={{ backgroundColor: props.backgroundColor }}
+      style={{backgroundColor: props.backgroundColor}}
     >
       <img src={props.imageSource} alt="flyers" />
       <div className={style.text}>
@@ -82,7 +82,7 @@ export function ActionCard(props) {
           <FontAwesomeIcon
             icon={props.icon}
             className="display-5"
-            style={{ color: props.iconColor }}
+            style={{color: props.iconColor}}
           />
         </div>
 
@@ -93,7 +93,7 @@ export function ActionCard(props) {
         <Link
           to={props.target}
           className={`btn btn-${props.buttonType}`}
-          style={{ width: "fit-content" }}
+          style={{width: "fit-content"}}
         >
           Learn more
         </Link>

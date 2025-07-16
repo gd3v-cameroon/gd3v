@@ -1,9 +1,9 @@
 import "aos/dist/aos.css";
 import "./section3.css";
-import { useTranslation } from "react-i18next";
+import {useTranslation} from "react-i18next";
 
 export default function Section3() {
-const {t} = useTranslation()
+  const {t} = useTranslation();
 
   return (
     <div id="section3">
@@ -85,7 +85,7 @@ const {t} = useTranslation()
           </div>
 
           <button type="submit" className="btn btn-primary w-100 mt-4 py-2">
-          {t("submit")}
+            {t("submit")}
           </button>
         </div>
       </form>

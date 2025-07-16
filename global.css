@@ -917,11 +917,11 @@ th {
 }
 .marquee::before {
   left: 0;
-  background: linear-gradient(to right, #0b0d17 50%, rgba(255, 32, 32, 0));
+  background: linear-gradient(to right, #000000 50%, rgba(255, 32, 32, 0));
 }
 
 .marquee::after {
-  background: linear-gradient(to left, #060e40 40%, rgba(0, 0, 0, 0));
+  background: linear-gradient(to left, #000000 40%, rgba(0, 0, 0, 0));
   right: 0;
 }
 
@@ -1175,4 +1175,24 @@ th {
 .px-10{
   padding-left: 4.5rem !important;
   padding-right: 4.5rem !important;
+}
+.px-11{
+  padding-left: 5rem !important;
+  padding-right: 5rem !important;
+}
+.px-12{
+  padding-left: 5.5rem !important;
+  padding-right: 5.5rem !important;
+}
+.px-13{
+  padding-left: 6rem !important;
+  padding-right: 6rem !important;
+}
+.px-14{
+  padding-left: 6.5rem !important;
+  padding-right: 6.5rem !important;
+}
+.px-15{
+  padding-left: 7rem !important;
+  padding-right: 7rem !important;
 }

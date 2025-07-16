@@ -15,10 +15,10 @@ export default function PrendreRendezVous() {
               className="gt-20 fw-bold mobile-text-center mobile-gt-10"
               style={{color: "rgb(51, 153, 255)"}}
             >
-              Obtenez un rendez-vous avec un Chef de projet de Gdev.
+              Obtenez un rendez-vous avec un Chef de projet de gdev.
             </p>
             <p className="gt-5 text-light fw-bold">
-              <span >Via WhatsApp.</span>
+              <span>Via WhatsApp.</span>
               <a
                 href="https://whatsapp.com/channel/0029Vb2tRgJBfxoDP6K2Di1S"
                 target="_blank"

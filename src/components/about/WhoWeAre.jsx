@@ -1,4 +1,4 @@
-import React from 'react'
+import React from "react";
 
 const WhoWeAre = () => {
   return (
@@ -10,7 +10,7 @@ const WhoWeAre = () => {
             className="text-lighter"
             style={{textAlign: "justify", lineHeight: "40px"}}
           >
-            Gdev is a{" "}
+            gdev is a{" "}
             <span className="text-light">young and dynamic startup</span>, based
             in Cameroon, specialized in creating{" "}
             <span className="text-light">smart and flexible digital tools</span>
@@ -34,7 +34,7 @@ const WhoWeAre = () => {
           >
             Whether you’re a <span className="text-light">growing startup</span>{" "}
             or an <span className="text-light">established company</span>{" "}
-            looking to optimize your processes, Gdev is here to{" "}
+            looking to optimize your processes, gdev is here to{" "}
             <span className="text-light">turn your ideas</span> into concrete,
             high-performance, and tailor-made solutions.
           </p>
@@ -42,6 +42,6 @@ const WhoWeAre = () => {
       </div>
     </div>
   );
-}
+};
 
-export default WhoWeAre
+export default WhoWeAre;

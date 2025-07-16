@@ -3,29 +3,24 @@ import Aos from "aos";
 import "aos/dist/aos.css";
 //import gdev form validation
 
-import { useEffect, useRef } from "react";
-import React, { useState } from 'react';
-
-
+import {useEffect, useRef} from "react";
+import React, {useState} from "react";
 
 export default function ServicesPublicSection({
-
   heading = "",
   paragraph = "",
   advertPoints = [],
 }) {
+  const formElement = useRef();
 
-const formElement = useRef();
-
-let bulbAdvertAnimationStartTime = 200;
-let textAdvertAnimationStartTime = 1400;
-let advertAnimationDuration = 300;
+  let bulbAdvertAnimationStartTime = 200;
+  let textAdvertAnimationStartTime = 1400;
+  let advertAnimationDuration = 300;
 
   useEffect(() => {
-    Aos.init({ duration: 100 });
-    
+    Aos.init({duration: 100});
   }, []);
- 
+
   const bulbColors = [
     "#010C22, #B81EDF",
     "#010C22, #FF038B",
@@ -33,7 +28,6 @@ let advertAnimationDuration = 300;
     "#010C22, #08FC4C",
   ];
 
-  
   return (
     <section id={style.servicesPublicSection}>
       <div className={style.sec + " col-8"} id={style.left}>
@@ -115,7 +109,7 @@ let advertAnimationDuration = 300;
               name="budget"
               className="form-control mt-0"
               required
-              gdev-props = '{"name": "budget", "type": "text", "minChar": "2"}'
+              gdev-props='{"name": "budget", "type": "text", "minChar": "2"}'
             />
           </div>
 
@@ -133,7 +127,10 @@ let advertAnimationDuration = 300;
           </div>
 
           <div className={style.submitBtn + " mt-5"}>
-            <button className="btn btn-primary" onClick={() => validateForm(formElement)}>
+            <button
+              className="btn btn-primary"
+              onClick={() => validateForm(formElement)}
+            >
               Send Request
             </button>
           </div>
@@ -142,11 +139,9 @@ let advertAnimationDuration = 300;
       <div id={style.absoluteBulb1} className={style.absoluteBulb}></div>
     </section>
   );
-
 }
 
-function validateForm(f){
-  
-  let validator = new GdevFormValidation(f.current, 'fr');
+function validateForm(f) {
+  let validator = new gdevFormValidation(f.current, "fr");
   validator.validate();
 }

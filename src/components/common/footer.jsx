@@ -16,11 +16,10 @@ import {
   faYoutube,
 } from "@fortawesome/free-brands-svg-icons";
 import {useEffect} from "react";
-import { useTranslation } from "react-i18next";
+import {useTranslation} from "react-i18next";
 
 export default function Footer() {
-
-  const {t} = useTranslation()
+  const {t} = useTranslation();
 
   const icons = [
     <FontAwesomeIcon
@@ -141,13 +140,11 @@ export default function Footer() {
           <div id="footerSection2Left" data-aos="fade-up" data-aos-once="true">
             <img
               src={gdevLogo}
-              alt="Gdev"
+              alt="gdev"
               className="tablet-height-100 mobile-height-100"
               style={{height: "200px"}}
             />
-            <p className="wh-2 gt-4">
-            {t("bridgeTheTechGap")}
-            </p>
+            <p className="wh-2 gt-4">{t("bridgeTheTechGap")}</p>
           </div>
 
           <div id="footerSection2Right" className="width-fit-content">
@@ -164,7 +161,7 @@ export default function Footer() {
             <ul className="wh-2 fw-normal gt-5">
               <li className="text-white">{t("training")}</li>
 
-              <li >Design</li>
+              <li>Design</li>
               <li>{t("mobileDev")}</li>
               <li>{t("webDev")}</li>
               <li>{t("programmingBasics")}</li>

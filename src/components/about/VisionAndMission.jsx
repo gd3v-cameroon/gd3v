@@ -1,4 +1,4 @@
-import React from 'react'
+import React from "react";
 
 const VisionAndMission = () => {
   return (
@@ -10,7 +10,7 @@ const VisionAndMission = () => {
             <span className="fw-bolder text-light gt-13 ">Vision</span>
           </div>
           <p className="gt-8 wh-3 text-justify">
-            At Gdev, we envision a world where technology drives accessible
+            At gdev, we envision a world where technology drives accessible
             growth for everyone. Our goal is to be a key player in digital
             innovation, providing powerful, intuitive tools that help developers
             and businesses reach their full potential. We are committed to
@@ -36,6 +36,6 @@ const VisionAndMission = () => {
       </div>
     </div>
   );
-}
+};
 
-export default VisionAndMission
+export default VisionAndMission;

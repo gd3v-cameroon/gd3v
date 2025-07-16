@@ -1,4 +1,3 @@
-import React from "react";
 import vsLogo from "../../assets/vs_logo.png";
 import parrain from "../../assets/parrain.png";
 import styles from "./Partners.module.css"; // Renamed 'style' to 'styles' to avoid conflicts
@@ -14,7 +13,7 @@ const Partners = ({
     color: "white",
     boxShadow:
       "2px 2px 4px rgba(0, 0, 0, 0.3), -2px -2px 4px rgba(255, 255, 255, 0.2)",
-    background: "linear-gradient(to right, #000000, #0c0c69)",
+    background: "linear-gradient(to right, #000000, #0a0a0dff)",
   },
 }) => {
   const partners = [
