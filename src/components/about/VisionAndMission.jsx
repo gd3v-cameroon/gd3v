@@ -10,7 +10,7 @@ const VisionAndMission = () => {
             <span className="fw-bolder text-light gt-13 ">Vision</span>
           </div>
           <p className="gt-8 wh-3 text-justify">
-            At gdev, we envision a world where technology drives accessible
+            At gd3v, we envision a world where technology drives accessible
             growth for everyone. Our goal is to be a key player in digital
             innovation, providing powerful, intuitive tools that help developers
             and businesses reach their full potential. We are committed to

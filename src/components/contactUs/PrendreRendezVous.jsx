@@ -1,7 +1,7 @@
 import React from "react";
 import Partners from "../Home/Partners";
 import {useTranslation} from "react-i18next";
-import customer_service from "../../assets/customer_service.svg";
+import { gd3v_customer_advert_girl } from "../../config";
 
 export default function PrendreRendezVous() {
   const {t} = useTranslation();
@@ -96,7 +96,7 @@ export default function PrendreRendezVous() {
         </div>
 
         <img
-          src={customer_service}
+          src={gd3v_customer_advert_girl}
           className="width-500 mx-3 mobile-w-100 ipad-w-100"
         />
       </div>

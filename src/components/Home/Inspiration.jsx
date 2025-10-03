@@ -1,8 +1,6 @@
 import React, {useEffect, useState} from "react";
 import GrowthPhases from "./GrowthPhases";
 import "./section2.css";
-import productivity from "../../assets/productivity.svg";
-import training from "../../assets/training.svg";
 import useObserver from "../../hooks/useObserver";
 const Inspiration = () => {
   const handleIntersect = (entry) => {
@@ -43,7 +41,9 @@ const Inspiration = () => {
       title: "Shape Your Vision and Define Your Path",
       description:
         "Every groundbreaking project starts with a spark. We help you turn that spark into a blazing vision — refining your concepts, unlocking creativity, and crafting a roadmap to bring your boldest ideas to life",
-      icon: <i className="bi bi-lightbulb i border-0"></i>,
+      icon: (className) => (
+        <i className={`bi bi-lightbulb i border-0 ${className}`}></i>
+      ),
       iconId: "icon2",
       image: null,
     },
@@ -53,9 +53,10 @@ const Inspiration = () => {
       title: "Build with Precision and Efficiency",
       description:
         "Watch your vision take shape. Our tools and guidance empower you to build faster, optimize workflows, and focus on what truly matters — turning ambitious concepts into powerful, polished solutions.",
-      icon: <i className="bi bi-lightning i border-0"></i>,
+      icon: (className) => (
+        <i className={`bi bi-lightning i border-0 ${className}`}></i>
+      ),
       iconId: "icon3",
-      image: productivity,
     },
     {
       id: "line4",
@@ -63,9 +64,10 @@ const Inspiration = () => {
       title: "Learn, Adapt, and Stay Ahead",
       description:
         "The tech world evolves at lightning speed, and we make sure you do too. Access hands-on training, sharpen your skills, and gain the confidence to tackle any challenge that comes your way.",
-      icon: <i className="bi bi-mortarboard i border-0"></i>,
+      icon: (className) => (
+        <i className={`bi bi-mortarboard i border-0 ${className}`}></i>
+      ),
       iconId: "icon4",
-      image: training,
     },
     {
       id: "line5",
@@ -73,7 +75,9 @@ const Inspiration = () => {
       title: "Connect, Collaborate, and Grow Together",
       description:
         "Success doesn’t happen in isolation. Connect with like-minded creators, share knowledge, and collaborate with innovators worldwide. Because the best ideas grow stronger when nurtured by a vibrant community.",
-      icon: <i className="bi bi-people i border-0"></i>,
+      icon: (className) => (
+        <i className={`bi bi-people i border-0 ${className}`}></i>
+      ),
       iconId: "icon5",
       image: null,
     },
@@ -90,11 +94,11 @@ const Inspiration = () => {
           </div>
           <div className="d-flex align-items-center justify-content-center text-center">
             <span className="fw-bold gt-13 text-light">
-              The gdev Path to Build, Learn, and Thrive
+              The gd3v Path to Build, Learn, and Thrive
             </span>
           </div>
         </div>
-        <div id="d-flex flex-column">
+        <div className="d-flex flex-column gap-3">
           {phases.map((phase, i) => (
             <GrowthPhases key={i} phase={phase} index={i} />
           ))}

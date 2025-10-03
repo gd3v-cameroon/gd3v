@@ -1,4 +1,3 @@
-import gdevLogo from "../../assets/logo.svg";
 import "./footer.css";
 import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
 import Aos from "aos";
@@ -17,6 +16,7 @@ import {
 } from "@fortawesome/free-brands-svg-icons";
 import {useEffect} from "react";
 import {useTranslation} from "react-i18next";
+import { gd3v_logo } from "../../config";
 
 export default function Footer() {
   const {t} = useTranslation();
@@ -139,7 +139,7 @@ export default function Footer() {
         <div id="footerSection2">
           <div id="footerSection2Left" data-aos="fade-up" data-aos-once="true">
             <img
-              src={gdevLogo}
+              src={gd3v_logo}
               alt="gdev"
               className="tablet-height-100 mobile-height-100"
               style={{height: "200px"}}
@@ -149,22 +149,22 @@ export default function Footer() {
 
           <div id="footerSection2Right" className="width-fit-content">
             <ul>
-              <li className="text-white">{t("company")}</li>
+              <li className="text-white gt-5">{t("company")}</li>
 
-              <Link className="text-decoration-none gt-2" to={"/contact"}>
-                <li className="wh-2 fw-normal gt-5">{t("AboutUs")}</li>
+              <Link className="text-decoration-none gt-2" to={"/about-us"}>
+                <li className="wh-2 fw-normal gt-4">{t("AboutUs")}</li>
               </Link>
               <Link className="text-decoration-none gt-2" to={"/contact"}>
-                <li className="wh-2 fw-normal gt-5">{t("ContactUs")}</li>
+                <li className="wh-2 fw-normal gt-4">{t("ContactUs")}</li>
               </Link>
             </ul>
             <ul className="wh-2 fw-normal gt-5">
-              <li className="text-white">{t("training")}</li>
+              <li className="text-white gt-5">{t("training")}</li>
 
-              <li>Design</li>
-              <li>{t("mobileDev")}</li>
-              <li>{t("webDev")}</li>
-              <li>{t("programmingBasics")}</li>
+              <li className="gt-4">Design</li>
+              <li className="gt-4">{t("mobileDev")}</li>
+              <li className="gt-4">{t("webDev")}</li>
+              <li className="gt-4">{t("programmingBasics")}</li>
             </ul>
           </div>
         </div>

@@ -1,7 +1,6 @@
 import React from "react";
-import sampleCode from "../../assets/gd_form_validator_code.png";
 import {useTranslation} from "react-i18next";
-import {formvalidatorDocumentationURL} from "../../config";
+import {formvalidatorDocumentationURL, gd3v_form_validator_showcase} from "../../config";
 const GdevFormValidatorSection = () => {
   const {t} = useTranslation();
   return (
@@ -79,7 +78,7 @@ const GdevFormValidatorSection = () => {
           >
             <div className="w-100">
               <img
-                src={sampleCode}
+                src={gd3v_form_validator_showcase}
                 className="w-100 height-400 b-t-r-2 b-t-l-2"
               />
             </div>

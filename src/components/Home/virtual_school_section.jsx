@@ -1,8 +1,7 @@
 import React from "react";
 import style from "./vs_.module.css";
-import vsImgShowcase from "../../assets/vsImgShowcase.svg";
 import { useTranslation } from "react-i18next";
-import { virtualschoolURL } from "../../config";
+import {companies } from "../../config";
 
 const VirtualSchoolSection = () => {
 
@@ -21,7 +20,7 @@ const VirtualSchoolSection = () => {
         <div className="pb-5">
           <div className="d-flex align-items-center justify-content-center">
             <span className="fw-bold gt-4 " style={{color: "#3399FF"}}>
-              VIRTUAL SCHOOL
+              {companies.eSchuul.name}
             </span>
           </div>
           <div className="d-flex align-items-center justify-content-center fw-bold gt-13 flex-column mobile-px-2">
@@ -48,7 +47,7 @@ const VirtualSchoolSection = () => {
           data-aos-once="true"
         >
           <img
-            src={vsImgShowcase}
+            src={companies.eSchuul.showcase}
             className="w-100 ipad-height-300 ipad-w-fit-content mobile-height-300 mobile-w-fit-content"
           />
           <i
@@ -58,7 +57,7 @@ const VirtualSchoolSection = () => {
             className={`position-absolute top-0 end-0  ${style.create_school_button_container} ipad-m-2 mobile-m-2`}
           >
             <a
-              href={virtualschoolURL}
+              href={companies.eSchuul.website}
               className="text-decoration-none"
               target="_black"
             >

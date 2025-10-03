@@ -1,13 +1,12 @@
 //import bootstrap
 
 import "./header.css";
-import gdevLogo from "../../assets/logo.svg";
 import {Link} from "react-router-dom";
 import SEOHelmet from "./helmet";
 import {useEffect, useState} from "react";
 import {useTranslation} from "react-i18next";
 import LanguageSwitcher from "./languageSwitcher";
-import {formvalidatorDocumentationURL} from "../../config";
+import {companies, formvalidatorDocumentationURL, gd3v_logo} from "../../config";
 //create header component
 function Header() {
   const [sideNav, setSideNav] = useState(false);
@@ -19,19 +18,6 @@ function Header() {
   }, []);
   return (
     <>
-      <SEOHelmet
-        title="Gd3v"
-        favicon={"image/svg+xml /icon.svg"}
-        ogTitle={"Innovate with Gd3v - Mobile, Web, Design, and AI Solutions"}
-        ogDescription={
-          "Meet Gd3v, a team of passionate innovators delivering cutting-edge mobile apps, websites, designs, and AI solutions. Explore our open-source packages and let's shape the future of tech together!"
-        }
-        ogImage={
-          "https://i.postimg.cc/v86cQ8Mr/removal-ai-68a74532-f4d0-4b18-87c3-ffe7a11deffe-screenshot-2024-06-20-075650-19-Z4-RR.png"
-        }
-        ogUrl={"https://Gd3v.com"}
-        themeColor={"#0f1214"}
-      />
       <nav
         className="header py-2 fixed-top mobile-px-2 border-b-1 "
         style={{borderColor: "rgb(32, 35, 38)"}}
@@ -42,7 +28,7 @@ function Header() {
             <img
               className="img-responsive"
               id="logo"
-              src={gdevLogo}
+              src={gd3v_logo}
               alt="logo"
             />
           </Link>
@@ -114,7 +100,7 @@ function Header() {
                 {t("startLearning")} ?
               </a>
               <a
-                href="/myvirtualschool/create"
+                href={companies.eSchuul.signup_url}
                 target="_blank"
                 className="btn bg-light vs_create_hero_btn  gt-4 fw-bold flex-shrink-0 tablet-mx-4 ipad-mx-4 mobile-mx-4"
                 style={{textDecoration: "none"}}

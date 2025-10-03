@@ -1,11 +1,10 @@
 import "aos/dist/aos.css";
 import "./section1.css";
-import back from "../../assets/bag1.png";
 import {Link} from "react-router-dom";
-import React from "react";
 import TypeWriter from "../common/typeWriter";
 import Space from "./../common/space";
 import {useTranslation} from "react-i18next";
+import { gd3v_advert_video } from "../../config";
 
 export default function Section1() {
   const {t} = useTranslation();
@@ -22,7 +21,7 @@ export default function Section1() {
         style={{objectFit: "contain", zIndex: 1}}
       >
         <video
-          src={`https://pub-d5d2c12b2dc54d0f853bbce0018878b2.r2.dev/advert_bg_video.mp4`}
+          src={gd3v_advert_video}
           muted
           autoPlay
           controls={false}

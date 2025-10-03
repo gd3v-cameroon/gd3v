@@ -1,5 +1,6 @@
 import React from "react";
 import {Link} from "react-router-dom";
+import { gd3v_mini_logo } from "../../config";
 
 const Section1 = () => {
   return (
@@ -7,7 +8,7 @@ const Section1 = () => {
       className="position-relative  mobile-h-fit-content ipad-h-fit-content"
       style={{
         height: "calc(100vh - 80px)",
-        backgroundImage: "url('/miniLogo.png')",
+        backgroundImage: `url('${gd3v_mini_logo}')`,
         backgroundRepeat: "no-repeat",
         backgroundSize: "contain",
         backgroundPosition: "center",
@@ -37,7 +38,7 @@ const Section1 = () => {
             data-aos-delay="100"
             data-aos-once="true"
           >
-            At gdev, we turn your ideas into digital realities. From platforms
+            At gd3v, we turn your ideas into digital realities. From platforms
             to smart tools, we build seamless, high-performance solutions with
             you every step of the way.
           </p>
@@ -69,7 +70,7 @@ const Section1 = () => {
             data-aos-delay="100"
             data-aos-once="true"
           >
-            Work with Ggev, and let’s build the future of digital together!
+            Work with Gd3v, and let’s build the future of digital together!
           </Link>
         </div>
       </div>

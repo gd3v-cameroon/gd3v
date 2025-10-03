@@ -1,6 +1,5 @@
-import vsLogo from "../../assets/vs_logo.png";
-import parrain from "../../assets/parrain.png";
 import styles from "./Partners.module.css"; // Renamed 'style' to 'styles' to avoid conflicts
+import { eSchool_logo, gd3v_patner_parrain } from "../../config";
 
 const Partners = ({
   className = "",
@@ -19,11 +18,11 @@ const Partners = ({
   const partners = [
     {
       name: "Virtual school",
-      logo: vsLogo, // Corrected import usage
+      logo: eSchool_logo, // Corrected import usage
     },
     {name: "SPD TECH", logo: null},
     {name: "PaleS", logo: null},
-    {name: "Parrain", logo: parrain},
+    {name: "Parrain", logo: gd3v_patner_parrain},
     {name: "CodeMe", logo: null},
     {name: "LNing", logo: null},
     {name: "lida", logo: null},

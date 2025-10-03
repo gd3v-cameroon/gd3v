@@ -1,13 +1,17 @@
 import "aos/dist/aos.css";
 import "./section3.css";
 import {useTranslation} from "react-i18next";
+import { gd3v_advert_girl } from "../../config";
 
 export default function Section3() {
   const {t} = useTranslation();
 
   return (
     <div id="section3">
-      <div className="left "></div>
+      <div
+        style={{backgroundImage: `url('${gd3v_advert_girl}')`}}
+        className="left "
+      ></div>
       <form
         id="contactForm"
         form_validator_design="ifta-label"

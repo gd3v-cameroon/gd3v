@@ -1,10 +1,8 @@
 import React from "react";
 import style from "./Services.module.css";
 import ServiceCard from "./ServiceCard";
-import internsCam from "../../assets/internsCam.png";
-import web from "../../assets/web.png";
-import aiGirl from "../../assets/AiFemale.png";
 import {useTranslation} from "react-i18next";
+import { ai_girl, intenscam_showcase, website_showcase } from "../../config";
 const Services = () => {
   const {t} = useTranslation();
 
@@ -14,7 +12,7 @@ const Services = () => {
       title: t("mobileDev"),
       description: t("atgdevWeBuild"),
       // "At gdev, we build powerful, user-friendly mobile apps for iOS and Android. Our team focuses on performance, sleek design, and features that make a difference — turning ideas into seamless digital experiences.",
-      image: internsCam,
+      image: intenscam_showcase,
     },
 
     {
@@ -22,7 +20,7 @@ const Services = () => {
       title: t("webDev"),
       description: t("weCreateFast"),
       // "We create fast, responsive web solutions tailored to your needs. Our developers and designers work together to build platforms that are visually stunning, scalable, and optimized for performance.",
-      image: web,
+      image: website_showcase,
     },
 
     {
@@ -30,7 +28,7 @@ const Services = () => {
       title: t("artificialIntelligence"),
       description: t("transformYourBusiness"),
       // "Transform your business with AI-driven solutions built by gdev. We design intelligent systems that automate workflows, analyze data, and deliver personalized experiences — unlocking new possibilities.",
-      image: aiGirl,
+      image: ai_girl,
     },
   ];
   return (

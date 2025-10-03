@@ -3,7 +3,7 @@ const GrowthPhases = ({phase, index}) => {
   const direction = index % 2 !== 0 ? "flex-row" : "flex-row-reverse";
   return (
     <div
-      className={`d-flex   justify-content-center w-100 ${direction} growthphase mobile-flex-column ipad-flex-column`}
+      className={`d-flex  justify-content-center w-100 ${direction} growthphase mobile-flex-column ipad-flex-column`}
     >
       <div
         className="col-4 pe-4 left-side mobile-w-100 ipad-w-100"
@@ -13,7 +13,11 @@ const GrowthPhases = ({phase, index}) => {
           opacity: "0",
         }}
       >
-        <div className={`d-flex flex-row align-items-center gap-2`}>
+        <div
+          className={`d-flex flex-row align-items-center gap-2 ${
+            index % 2 !== 0 && "justify-content-end"
+          }`}
+        >
           <div
             className="d-flex align-items-center justify-content-center border-r-3 border-b-3 border-color-jira rounded-circle flex-shrink-0"
             style={{height: "30px", width: "30px"}}
@@ -24,8 +28,6 @@ const GrowthPhases = ({phase, index}) => {
             {phase.step}
           </h4>
         </div>
-
-        <p className="gt-9 text-light fw-bold">{phase.title}</p>
       </div>
 
       <div
@@ -37,7 +39,7 @@ const GrowthPhases = ({phase, index}) => {
           id={phase.iconId}
           className="indicatorIcon d-flex align-items-center justify-content-center"
         >
-          {phase.icon}
+          {phase.icon()}
         </div>
         <div className="line" id={phase.id}></div>
       </div>
@@ -50,16 +52,31 @@ const GrowthPhases = ({phase, index}) => {
           opacity: "0",
         }}
       >
-        <div>{phase.description}</div>
-        <div className="mb-5 position-relative">
-          <img src={phase.image} className="height-300 mobile-w-100 ipad-w-100" />
-          <div
-            className="w-100 h-100 top-0 left-0 m-0 position-absolute"
-            style={{
-              background:
-                "linear-gradient(to right, #03011c, transparent, #03011c)",
-            }}
-          ></div>
+        <div
+          style={{
+            border: "1px solid #232337",
+            background: "linear-gradient(to top, #000a1d, black)",
+          }}
+          className=" p-4 d-flex flex-column gap-4 br-3"
+        >
+          <div>
+            <div
+              className="d-flex align-items-center justify-content-center"
+              style={{
+                width: "30px",
+                height: "30px",
+                boxShadow: "0 0 10px .1px #765dff9c",
+                border: "1px solid #765dff9c",
+                borderRadius: "10px",
+              }}
+            >
+              {phase.icon("text-primary")}
+            </div>
+          </div>
+          <div>
+            <h5 className="gt-5 text-light fw-bold">{phase.title}</h5>
+            <p className="gt-4">{phase.description}</p>
+          </div>
         </div>
       </div>
     </div>
