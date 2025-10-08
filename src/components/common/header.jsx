@@ -94,7 +94,7 @@ function Header() {
             <div className="d-flex flex-row mobile-flex-column mobile-h-100 gap-3 align-items-center">
               <a
                 target="_blank"
-                href="/myvirtualschool/signin/trainee/Gd3v university/YUEIU-RT-YIOJOIT8ORE[]THTOIJ8H_87623FECWUDVSYRTFDT7W6EFKSDYS80W43"
+                href={`${companies.eSchuul.website}/courses`}
                 className="btn btn-success gt-4 fw-bold flex-shrink-0 tablet-mx-4 ipad-mx-4 mobile-mx-4"
               >
                 {t("startLearning")} ?
