@@ -11,10 +11,16 @@ import ContactUsForm from "../../components/contactUs/ContactUsForm";
 import WhoWeAre from "../../components/about/WhoWeAre";
 import VisionAndMission from "../../components/about/VisionAndMission";
 import TechSolutions from "../../components/about/TechSolutions";
+import PageMetadata from "../../components/common/PageMetadata";
 
 export default function AboutUs() {
   return (
     <>
+      <PageMetadata
+        title="About GD3V - Who We Are & What We Build"
+        description="Meet the team behind GD3V. We're developers, designers, and problem-solvers building mobile, web, and AI solutions for businesses ready to innovate. Creators of eSchuul."
+        url="https://gd3v.com/about-us"
+      />
       <Header />
       <div className="overflow-hidden">
         <Space height="70px" backgroundColor="#010A1C" />

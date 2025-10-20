@@ -3,10 +3,16 @@ import Footer from "../../components/common/footer";
 import Space from "../../components/common/space";
 import ContactUsForm from "../../components/contactUs/ContactUsForm";
 import PrendreRendezVous from "../../components/contactUs/PrendreRendezVous";
+import PageMetadata from "../../components/common/PageMetadata";
 
 export default function ContactUs() {
   return (
     <>
+      <PageMetadata
+        title="Contact GD3V - Let's Build Something"
+        description="Have a project in mind? Get in touch with GD3V to discuss your mobile app, web platform, or AI solution. Let's turn your idea into reality."
+        url="https://gd3v.com/contact"
+      />
       <Header />
       <div
         className="overflow-hidden"
