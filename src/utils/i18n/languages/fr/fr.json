@@ -176,5 +176,20 @@
 	"TechSolutionsEnsuringThe": "garantissant le succès futur de votre projet. C’est notre priorité.",
 	"TechSolutionsTHisFirst": "Cette première étape comprend",
 	"TechSolutionsDefiningThe": "la définition des fonctionnalités clés",
-	"TechSolutionsOfYour": "de votre projet ainsi que des spécifications techniques associées."
+	"TechSolutionsOfYour": "de votre projet ainsi que des spécifications techniques associées.",
+
+
+	"comment to delimit Contact page": "Contact page",
+	"PrendreRendezVousObtenezUn": "Obtenez un rendez-vous avec un Chef de projet de gdev.",
+	"PrendreRendezVousViaWhatsApp": "Via WhatsApp.",
+	"PrendreRendezVousEntretientTele": "Entretien téléphonique",
+	"PrendreRendezVousLorsEntretient": "Lors de notre entretien téléphonique, après avoir présenté votre produit et votre plan de développement à notre chef de projet, il vous donnera un aperçu des enjeux majeurs, des principes fondamentaux du processus de création de votre application, des erreurs courantes à éviter, ainsi qu'une estimation du temps et des coûts associés à sa réalisation.",
+	"PrendreRendezVousBienPrepare": "Bien préparer mon entretien",
+	"PrendreRendezVousAvantNotre": " Avant notre rencontre, veillez à préparer autant de détails que possible sur votre projet afin que nous puissions vous apporter l'aide la plus pertinente. Pour vous y aider, posez-vous les questions suivantes.",
+	"PrendreRendezVousAQuel": "À quel public mon produit/service est-il destiné ?",
+	"PrendreRendezVousQuellesSont": "Quelles sont les problématiques auxquelles il répond ?",
+	"PrendreRendezVousReconnusPar":"Reconnu par plus de 10+ startups et entreprises."
+
+
+
 }

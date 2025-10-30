@@ -206,6 +206,7 @@ export default function Footer() {
 							<Link className="text-decoration-none gt-2" to={"/contact"}>
 								<li className="wh-2 fw-normal gt-4">{t("ContactUs")}</li>
 							</Link>
+              
 						</ul>
 						<ul className="wh-2 fw-normal gt-5">
 							<li className="text-white gt-5">{t("training")}</li>

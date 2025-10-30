@@ -15,10 +15,10 @@ export default function PrendreRendezVous() {
               className="gt-20 fw-bold mobile-text-center mobile-gt-10"
               style={{color: "rgb(51, 153, 255)"}}
             >
-              Obtenez un rendez-vous avec un Chef de projet de gdev.
+              {t("PrendreRendezVousObtenezUn")}
             </p>
             <p className="gt-5 text-light fw-bold">
-              <span>Via WhatsApp.</span>
+              <span>{t("PrendreRendezVousViaWhatsApp")}</span>
               <a
                 href="https://whatsapp.com/channel/0029Vb2tRgJBfxoDP6K2Di1S"
                 target="_blank"
@@ -38,16 +38,11 @@ export default function PrendreRendezVous() {
                 <span className="icon mx-2">
                   <i className="bi bi-telephone"></i>
                 </span>
-                Entretien téléphonique
+                {t("PrendreRendezVousEntretientTele")}
               </div>
               <div className="content">
                 <p className="gt-5 wh-2 text-justify">
-                  Lors de notre entretien téléphonique, après avoir présenté
-                  votre produit et votre plan de développement à notre chef de
-                  projet, il vous donnera un aperçu des enjeux majeurs, des
-                  principes fondamentaux du processus de création de votre
-                  application, des erreurs courantes à éviter, ainsi qu'une
-                  estimation du temps et des coûts associés à sa réalisation.
+                  {t("PrendreRendezVousLorsEntretient")}
                 </p>
               </div>
             </div>
@@ -58,19 +53,16 @@ export default function PrendreRendezVous() {
                 <span className="icon mx-2">
                   <i className="bi bi-clock"></i>
                 </span>
-                Bien préparer mon entretien
+                {t("PrendreRendezVousBienPrepare")}
               </div>
               <div className="content">
                 <p className="gt-5 wh-2 text-justify">
-                  Avant notre rencontre, veillez à préparer autant de détails
-                  que possible sur votre projet afin que nous puissions vous
-                  apporter l'aide la plus pertinente. Pour vous y aider,
-                  posez-vous les questions suivantes.
+                 {t("PrendreRendezVousAvantNotre")}
                 </p>
                 <ul className="wh-2">
-                  <li>À quel public mon produit/service est-il destiné ?</li>
+                  <li>{t("PrendreRendezVousAQuel")}</li>
                   <li>
-                    Quelles sont les problématiques auxquelles il répond ?
+                    {t("PrendreRendezVousQuellesSont")}
                   </li>
                 </ul>
               </div>
@@ -79,7 +71,7 @@ export default function PrendreRendezVous() {
             {/* Bloc 3: Témoignages */}
             <div className="bloc3 d-flex my-5 align-items-center gap-4 mobile-flex-column ipad-flex-column">
               <div className="aimePar col-4 mobile-w-100 ipad-w-100 wh-2">
-                Reconnu par plus de 10+ startups et entreprises.
+                {t("PrendreRendezVousReconnusPar")}
               </div>
               <Partners
                 style={{
