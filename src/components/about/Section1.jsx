@@ -1,8 +1,11 @@
 import React from "react";
 import {Link} from "react-router-dom";
 import { gd3v_mini_logo } from "../../config";
+import { useTranslation } from "react-i18next";
 
 const Section1 = () => {
+
+  const {t}= useTranslation();
   return (
     <div
       className="position-relative  mobile-h-fit-content ipad-h-fit-content"
@@ -25,8 +28,8 @@ const Section1 = () => {
           data-aos-delay="100"
           data-aos-once="true"
         >
-          We breathe innovation into every line of code, turning your ideas into{" "}
-          <strong className="text-primary">digital solutions.</strong>
+          {t("Section1WeBreath")}
+          <strong className="text-primary">{t("Section1DigitalSolution")}</strong>
         </p>
 
         <div className="ms-auto  col-6 d-flex flex-column gap-3 mobile-w-75 ipad-w-50 ipad-py-5 mobile-py-5">
@@ -38,9 +41,7 @@ const Section1 = () => {
             data-aos-delay="100"
             data-aos-once="true"
           >
-            At gd3v, we turn your ideas into digital realities. From platforms
-            to smart tools, we build seamless, high-performance solutions with
-            you every step of the way.
+            {t("Section1AtGdev")}
           </p>
           <p
             className="col-9 gt-8 fw-bold wh-2 text-light mobile-gt-5"
@@ -49,8 +50,7 @@ const Section1 = () => {
             data-aos-delay="100"
             data-aos-once="true"
           >
-            From design to delivery, we relentlessly bring your bold ambitions
-            to life...
+            
           </p>
         </div>
         <div className="w-100 d-flex gap-3 align-items-center justify-content-center mt-4">
@@ -70,7 +70,7 @@ const Section1 = () => {
             data-aos-delay="100"
             data-aos-once="true"
           >
-            Work with Gd3v, and let’s build the future of digital together!
+            {t("Section1WorkWith")}
           </Link>
         </div>
       </div>

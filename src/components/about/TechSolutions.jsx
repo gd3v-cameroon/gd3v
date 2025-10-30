@@ -1,30 +1,33 @@
 import React from "react";
+import { useTranslation } from "react-i18next";
 
 const TechSolutions = () => {
+  // TechSolutions
+
+  const {t} = useTranslation();
+
   return (
     <div className="pt-5 bg-dark">
       <div className="container d-flex flex-column align-items-center">
         <div className="col-7 text-center d-flex flex-column gap-4 wh-2 mobile-w-100 ipad-w-100 mobile-py-10">
           <h2 className="fw-bold text-light">
-            <span className="text-primary ">Technological</span> Solution
+            <span className="text-primary ">{t("TechSolutionsTechnological")}</span> {t("TechSolutionsSolution")}
           </h2>
           <p>
-            At the forefront of the latest trends and technological advances, we
-            design and develop the best solutions for each of your needs:
+            {t("TechSolutionsAtThe")}
             <span className="text-light fw-bold">
               {" "}
-              connected objects, micro-geolocation, artificial intelligence,
-              virtual reality
+              {t("TechSolutionsconnected")}
             </span>
             , etc.
           </p>
           <p>
-            We favor the latest, most robust and efficient technologies such as
+            {t("TechSolutionsWeFavor")}
             <span className="text-light fw-bold">
               {" "}
-              React Native, Node.js, Redux or Fire Base{" "}
+              {t("TechSolutionsReactNative")}{" "}
             </span>
-            for the development of your projects.
+            {t("TechSolutionsForthe")}
           </p>
         </div>
       </div>
@@ -40,19 +43,17 @@ const TechSolutions = () => {
               </div>
             </div>
             <p style={{lineHeight: "2"}}>
-              We like to be fully involved in projects by proposing the creation
-              and development of{" "}
+              {t("TechSolutionsWeLike")}{" "}
               <span className="text-light fw-bold">
                 {" "}
-                the UX (User experience){" "}
+                {t("TechSolutionsTheUx")}{" "}
               </span>{" "}
-              , then
+              , {t("TechSolutionsThen")}
               <span className="text-light fw-bold">
                 {" "}
-                the UI (User Interface) , Design{" "}
+                {t("TechSolutionsTheUi")}{" "}
               </span>{" "}
-              to ensure that the technical and commercial product design really
-              meets the needs of the target audience.
+              {t("TechSolutionsToEnsure")}
             </p>
           </div>
 
@@ -66,14 +67,11 @@ const TechSolutions = () => {
               </div>
             </div>
             <p style={{lineHeight: "2"}}>
-              We believe that close{" "}
-              <span className="text-light fw-bold"> collaboration </span> from
-              the very beginning of an idea is the{" "}
-              <span className="text-light fw-bold">key</span> to rapid and
-              efficient
-              <span className="text-light fw-bold"> development </span> ,
-              ensuring the future success of your project. We make this our
-              priority.
+              {t("TechSolutionsWeBelieve")}{" "}
+              <span className="text-light fw-bold"> {t("TechSolutionsCollab")} </span> {t("TechSolutionsFromThe")}{" "}
+              <span className="text-light fw-bold">{t("TechSolutionsKey")}</span> {t("TechSolutionsToRapid")}
+              <span className="text-light fw-bold"> {t("TechSolutionsdevelopement")} </span> ,
+              {t("TechSolutionsEnsuringThe")}
             </p>
           </div>
 
@@ -87,12 +85,12 @@ const TechSolutions = () => {
               </div>
             </div>
             <p style={{lineHeight: "2"}}>
-              This first step includes{" "}
+              {t("TechSolutionsTHisFirst")}{" "}
               <span className="text-light fw-bold">
                 {" "}
-                defining the key features{" "}
+                {t("TechSolutionsDefiningThe")}{" "}
               </span>{" "}
-              of your project and the associated technical specifications.
+              {t("TechSolutionsOfYour")}
             </p>
           </div>
         </div>

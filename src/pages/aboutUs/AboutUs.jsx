@@ -12,8 +12,11 @@ import WhoWeAre from "../../components/about/WhoWeAre";
 import VisionAndMission from "../../components/about/VisionAndMission";
 import TechSolutions from "../../components/about/TechSolutions";
 import PageMetadata from "../../components/common/PageMetadata";
+import { useTranslation } from "react-i18next";
 
 export default function AboutUs() {
+
+  const {t} = useTranslation();
   return (
     <>
       <PageMetadata
@@ -27,7 +30,7 @@ export default function AboutUs() {
         <Section1 />
         <div className="container d-flex flex-column justify-content-center align-items-center my-5">
           <div className="text-center fw-bold gt-17 text-light my-5 mobile-gt-9">
-            Request an estimate for your project
+            {t("RequestAnEstimate")}
           </div>
           <ContactUsForm />
         </div>

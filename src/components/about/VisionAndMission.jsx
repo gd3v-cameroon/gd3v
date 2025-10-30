@@ -1,6 +1,10 @@
 import React from "react";
+import { useTranslation } from "react-i18next";
 
 const VisionAndMission = () => {
+
+  const {t} = useTranslation();
+
   return (
     <div className="py-5">
       <div className="container d-flex flex-row gap-5 mobile-flex-column ipad-flex-column">
@@ -10,12 +14,7 @@ const VisionAndMission = () => {
             <span className="fw-bolder text-light gt-13 ">Vision</span>
           </div>
           <p className="gt-8 wh-3 text-justify">
-            At gd3v, we envision a world where technology drives accessible
-            growth for everyone. Our goal is to be a key player in digital
-            innovation, providing powerful, intuitive tools that help developers
-            and businesses reach their full potential. We are committed to
-            inspiring, learning continuously, and shaping a positive digital
-            future.
+{t("VisionAndMissionVision")}
           </p>
         </div>
 
@@ -25,12 +24,8 @@ const VisionAndMission = () => {
             <span className="fw-bolder text-light gt-13">Mission</span>
           </div>
           <p className="gt-8 wh-3 text-justify">
-            Our mission is to empower developers and businesses by creating
-            smart, flexible, and easy-to-use digital solutions. We strive to
-            simplify complex processes, foster innovation, and deliver impactful
-            technology that transforms ideas into reality. By collaborating
-            closely with our clients, we ensure every solution is crafted to
-            meet their evolving needs and drive lasting success.
+            
+            {t("VisionAndMissionMission")}
           </p>
         </div>
       </div>

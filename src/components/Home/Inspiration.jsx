@@ -2,7 +2,11 @@ import React, {useEffect, useState} from "react";
 import GrowthPhases from "./GrowthPhases";
 import "./section2.css";
 import useObserver from "../../hooks/useObserver";
+import { useTranslation } from "react-i18next";
 const Inspiration = () => {
+
+const {t} = useTranslation();
+
   const handleIntersect = (entry) => {
     const target = entry.target;
     let lineId = `${target
@@ -37,10 +41,10 @@ const Inspiration = () => {
   const phases = [
     {
       id: "line2",
-      step: "Ideas",
-      title: "Shape Your Vision and Define Your Path",
+      step: t("InspirationPhraseStep1"),
+      title: t("InspirationPhraseTitle1"),
       description:
-        "Every groundbreaking project starts with a spark. We help you turn that spark into a blazing vision — refining your concepts, unlocking creativity, and crafting a roadmap to bring your boldest ideas to life",
+        t("InspirationPhraseDescription1"),
       icon: (className) => (
         <i className={`bi bi-lightbulb i border-0 ${className}`}></i>
       ),
@@ -49,10 +53,10 @@ const Inspiration = () => {
     },
     {
       id: "line3",
-      step: "Productivity",
-      title: "Build with Precision and Efficiency",
+      step: t("InspirationPhraseStep2"),
+      title: t("InspirationPhraseTitle2"),
       description:
-        "Watch your vision take shape. Our tools and guidance empower you to build faster, optimize workflows, and focus on what truly matters — turning ambitious concepts into powerful, polished solutions.",
+        t("InspirationPhraseDescription2"),
       icon: (className) => (
         <i className={`bi bi-lightning i border-0 ${className}`}></i>
       ),
@@ -60,10 +64,10 @@ const Inspiration = () => {
     },
     {
       id: "line4",
-      step: "Training",
-      title: "Learn, Adapt, and Stay Ahead",
+      step: t("InspirationPhraseStep3"),
+      title: t("InspirationPhraseTitle3"),
       description:
-        "The tech world evolves at lightning speed, and we make sure you do too. Access hands-on training, sharpen your skills, and gain the confidence to tackle any challenge that comes your way.",
+        t("InspirationPhraseDescription3"),
       icon: (className) => (
         <i className={`bi bi-mortarboard i border-0 ${className}`}></i>
       ),
@@ -71,10 +75,10 @@ const Inspiration = () => {
     },
     {
       id: "line5",
-      step: "Community",
-      title: "Connect, Collaborate, and Grow Together",
+      step: t("InspirationPhraseStep4"),
+      title: t("InspirationPhraseTitle4"),
       description:
-        "Success doesn’t happen in isolation. Connect with like-minded creators, share knowledge, and collaborate with innovators worldwide. Because the best ideas grow stronger when nurtured by a vibrant community.",
+        t("InspirationPhraseDescription4"),
       icon: (className) => (
         <i className={`bi bi-people i border-0 ${className}`}></i>
       ),
@@ -89,12 +93,12 @@ const Inspiration = () => {
         <div className="pb-5 mb-5">
           <div className="d-flex align-items-center justify-content-center">
             <span className="fw-bold gt-6" style={{color: "#3399FF"}}>
-              FROM INSPIRATION TO GROWTH
+              {t("InspirationFromInspiration")}
             </span>
           </div>
           <div className="d-flex align-items-center justify-content-center text-center">
             <span className="fw-bold gt-13 text-light">
-              The gd3v Path to Build, Learn, and Thrive
+              {t("InspirationTheGd3v")}
             </span>
           </div>
         </div>
