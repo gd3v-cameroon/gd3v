@@ -20,6 +20,7 @@ import { gd3v_logo } from "../../config";
 
 export default function Footer() {
 	const { t } = useTranslation();
+	
 
 	const LINKS = [""];
 	const iconsAndLinks = [
@@ -32,7 +33,7 @@ export default function Footer() {
 					icon={faTiktok}
 				/>
 			),
-			link: "https://www.linkedin.com/company/gd3v/",
+			link: "https://www.tiktok.com/@gd3v_cameroun?is_from_webapp=1&sender_device=pc",
 		},
 		{
 			icon: (
@@ -42,7 +43,7 @@ export default function Footer() {
 					icon={faWhatsapp}
 				/>
 			),
-			link: "https://www.linkedin.com/company/gd3v/",
+			link: "https://whatsapp.com/channel/0029Vb2tRgJBfxoDP6K2Di1S",
 		},
 		{
 			icon: (
@@ -93,7 +94,7 @@ export default function Footer() {
 					icon={faGithub}
 				/>
 			),
-			link: "https://www.linkedin.com/company/gd3v/",
+			link: "https://github.com/gd3v-cameroon/",
 		},
 		{
 			icon: (
@@ -103,7 +104,7 @@ export default function Footer() {
 					icon={faYoutube}
 				/>
 			),
-			link: "https://www.linkedin.com/company/gd3v/",
+			link: "https://www.youtube.com/channel/UCRiiZseSiKoZwFUWdtuQEhQ",
 		},
 	];
 

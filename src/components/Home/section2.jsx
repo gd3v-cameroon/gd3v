@@ -77,9 +77,9 @@ export default function Section2() {
             <br />
             <p className="gt-5 text-secondary">{t("stuckInTech")}</p>
             <p>
-              <button className="btn btn-primary text-light">
+              <a href="https://eschuul.com/gd3v-multiversity-h6v3b" className="btn btn-primary text-light">
                 {t("enrollNow")}
-              </button>
+              </a>
             </p>
           </div>
           <div
