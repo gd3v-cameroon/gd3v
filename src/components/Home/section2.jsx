@@ -77,16 +77,21 @@ export default function Section2() {
             <br />
             <p className="gt-5 text-secondary">{t("stuckInTech")}</p>
             <p>
-              <a href="https://eschuul.com/gd3v-multiversity-h6v3b" className="btn btn-primary text-light">
+              <a
+                target="_blank"
+                href="https://eschuul.com/gd3v-multiversity-h6v3b"
+                className="btn btn-primary text-light"
+              >
                 {t("enrollNow")}
               </a>
             </p>
           </div>
           <div
-          className="br-2"
+            className="br-2"
             style={{
               padding: "1px",
-              background: "linear-gradient(-140deg, #3399ff8b 0%, #3399ff10 50%)",
+              background:
+                "linear-gradient(-140deg, #3399ff8b 0%, #3399ff10 50%)",
             }}
           >
             <div

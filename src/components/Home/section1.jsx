@@ -4,7 +4,7 @@ import {Link} from "react-router-dom";
 import TypeWriter from "../common/typeWriter";
 import Space from "./../common/space";
 import {useTranslation} from "react-i18next";
-import { gd3v_advert_video } from "../../config";
+import {gd3v_advert_video} from "../../config";
 
 export default function Section1() {
   const {t} = useTranslation();
@@ -13,7 +13,7 @@ export default function Section1() {
     <section
       className="section1 d-flex position-relative"
       style={{
-        minHeight: "100vh",
+        height: "100vh",
       }}
     >
       <div
@@ -26,7 +26,6 @@ export default function Section1() {
           autoPlay
           controls={false}
           className="h-auto w-auto"
-          
           loop
         ></video>
       </div>
@@ -40,15 +39,15 @@ export default function Section1() {
         }}
       >
         <Space height="60px" />
-        <div className="flex-grow-1 w-100 d-flex mobile-d-block align-items-center justify-content-center">
+        <div className="flex-grow-1 w-100 d-flex mobile-d-block  align-items-center justify-content-center ">
           <div
             data-aos="fade-down"
             data-aos-duration="2000"
             data-aos-once="true"
-            className="container my-3 mobile-my-10"
+            className="container my-3  d-flex flex-column mobile-h-100 mobile-justify-content-center "
           >
             <h1
-              className="text-white hero_advert_text col-8 mobile-w-100 ipad-w-100"
+              className="text-white hero_advert_text col-8 mobile-w-100 ipad-w-100 ipad-text-center"
               style={{fontWeight: "900", lineHeight: "1.1"}}
             >
               <span>{t("buildYour")}</span>
@@ -75,7 +74,7 @@ export default function Section1() {
               <span>{t("whereIdea")}</span>
             </h1>
             <p
-              className="gt-5 my-4 col-6 advert_sublet mobile-w-100"
+              className="gt-5 my-4 col-6 advert_sublet mobile-w-100 ipad-w-100 ipad-text-center"
               style={{color: "hsl(216deg 15.38% 74.51%)"}}
             >
               {t("elevateYourBusiness")} <br /> {t("turnYourIdeas")}
@@ -84,23 +83,23 @@ export default function Section1() {
             <div className="d-flex flex-row gap-2 mobile-flex-column">
               <Link
                 to="contact"
-                className="d-flex align-items-center btn btn-primary mobile-my-2 mobile-w-100 justify-content-center  gt-4 fw-bold p-2 width-fit-content"
+                className="d-flex align-items-center btn btn-primary mobile-my-2 mobile-w-100 ipad-w-100 justify-content-center  gt-4 fw-bold p-2 width-fit-content ipad-fit-content"
               >
                 <span>{t("letsTalk")}</span>
                 <i className="bi bi-chevron-right"></i>
               </Link>
               <a
-                href=" https://whatsapp.com/channel/0029Vb2tRgJBfxoDP6K2Di1S "
+                href="https://wa.me/237679041837?text=Hello%2C%20I%20am%20interested%20in%20your%20services."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="d-flex align-items-center btn  border-color-jira text-light mobile-my-2 mobile-w-100 justify-content-center  gt-4 fw-bold p-2 width-fit-content"
+                className="d-flex align-items-center btn  border-color-jira text-light mobile-my-2 mobile-w-100 ipad-w-100 justify-content-center  gt-4 fw-bold p-2 width-fit-content"
               >
                 <span>{t("whatsapUs")}</span>
                 <i className="bi bi-chevron-right text-light"></i>
               </a>
             </div>
             <div
-              className="mt-3 width-fit-content d-flex flex-row gap-2 align-items-center justify-content-center mobile-flex-column"
+              className="mt-3 width-fit-content d-flex flex-row gap-2 align-items-center justify-content-center mobile-flex-column  ipad-text-center ipad-flex-column ipad-w-100"
               style={{color: "hsl(216deg 15.38% 74.51%)"}}
             >
               <span className="gt-3 text-center">{t("dontMiss")}</span>
