@@ -17,8 +17,12 @@ const GdevFormValidatorSection = () => {
             data-aos-once="true"
           >
             <div className="width-fit-content my-3">
-              <h2 translate="no" className="fw-bold gt-4 " style={{color: " #3399FF"}}>
-                VELI 
+              <h2
+                translate="no"
+                className="fw-bold gt-4 "
+                style={{color: " #3399FF"}}
+              >
+                VELI
               </h2>
             </div>
             <h1 className="display-4 mb-4" style={{fontWeight: "900"}}>
@@ -46,8 +50,7 @@ const GdevFormValidatorSection = () => {
                 className="btn btn-outline-success text-light btn-lg gt-4"
                 onClick={async () => {
                   const fileUrl = "https://assets.gd3v.com/gd3v/veli.zip";
-
-                  try {
+                  https: try {
                     const response = await fetch(fileUrl);
                     const blob = await response.blob();
                     const link = document.createElement("a");
@@ -58,7 +61,7 @@ const GdevFormValidatorSection = () => {
                     document.body.removeChild(link);
                     URL.revokeObjectURL(link.href);
                   } catch (error) {
-                    console.error("Error downloading file:", error);
+                    alert("Failed to download file.");
                   }
                 }}
               >
