@@ -3,7 +3,7 @@ export const frontendAppBaseUrl = "http://localhost:5173";
 export const backendAppBaseUrl = "http://localhost:9000";
 export const adminEntry = `${frontendAppBaseUrl}/myvirtualschool/admin`;
 export const virtualschoolURL = `https://virtual-school-website-qeoi.vercel.app/`;
-export const formvalidatorDocumentationURL = `https://gdev-form-validator-ten.vercel.app/`;
+export const formvalidatorDocumentationURL = `https://veli.gd3v.com/`;
 const website_url = "https://gd3v.com";
 const gd3v_assets_url = `https://assets.gd3v.com/gd3v`;
 const eSchuul_website = "https://eSchuul.com";
@@ -31,7 +31,7 @@ const companies = {
   },
 
   gd3v_form_validator: {
-    name: "gd3v form validator",
+    name: "Veli",
     website: formvalidatorDocumentationURL,
     logo: gd3v_logo,
     showcase: gd3v_form_validator_showcase,

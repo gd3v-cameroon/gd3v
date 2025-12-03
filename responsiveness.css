@@ -485,6 +485,10 @@
 /* Small (ipad) */
 @media screen and (min-width: 480px) and (max-width: 767px) {
   /* Styles for larger mobile devices */
+  /* text alignment */
+  .ipad-text-center{
+    text-align: center !important;
+  }
   /*gap*/
   .ipad-gap-0 {
     gap: 0 !important;

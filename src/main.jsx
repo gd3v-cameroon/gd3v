@@ -15,8 +15,8 @@ import LanguageSwitcher from "./components/common/languageSwitcher.jsx";
 ReactDOM.createRoot(document.getElementById("root")).render(
   <>
     <Router />
-    <div
-      className="position-fixed me-3 mobile-d-flex ipad-d-flex align-items-center justify-content-center rounded-circle lifth-2 bg-primary"
+    {/* <div
+      className="d-none position-fixed me-3 mobile-d-flex ipad-d-flex align-items-center justify-content-center rounded-circle lifth-2 bg-primary"
       style={{
         display: "none",
         right: "0",
@@ -26,7 +26,7 @@ ReactDOM.createRoot(document.getElementById("root")).render(
         width: "50px",
       }}
     >
-      <LanguageSwitcher className={"mobile-p-3 ipad-p-3 border-0 text-light"} />
-    </div>
+      <LanguageSwitcher className={"mobile-p-3 ipad-p-3 border-0 text-light d-none"} />
+    </div> */}
   </>
 );

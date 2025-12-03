@@ -1,11 +1,14 @@
 import React from "react";
 import {useTranslation} from "react-i18next";
-import {formvalidatorDocumentationURL, gd3v_form_validator_showcase} from "../../config";
+import {
+  formvalidatorDocumentationURL,
+  gd3v_form_validator_showcase,
+} from "../../config";
 const GdevFormValidatorSection = () => {
   const {t} = useTranslation();
   return (
     <>
-      <section className="w-100 ">
+      <section id="veli" className="w-100 ">
         <div className="w-100 d-flex flex-row gap-5 align-items-center container tablet-w-100 ipad-w-100 mobil-w-100 mobile-flex-column ipad-flex-column justify-content-center moblie-my-3">
           <div
             className="custom-section text-white col-6 ipad-w-100 mobile-w-100"
@@ -14,9 +17,13 @@ const GdevFormValidatorSection = () => {
             data-aos-once="true"
           >
             <div className="width-fit-content my-3">
-              <span className="fw-bold gt-4 " style={{color: " #3399FF"}}>
-                {t("dataSanitization")}
-              </span>
+              <h2
+                translate="no"
+                className="fw-bold gt-4 "
+                style={{color: " #3399FF"}}
+              >
+                VELI
+              </h2>
             </div>
             <h1 className="display-4 mb-4" style={{fontWeight: "900"}}>
               {t("effortless")}
@@ -27,7 +34,7 @@ const GdevFormValidatorSection = () => {
             </h1>
             <p className="lead gt-5 text-secondary">
               {t("forgetWritingJavascript")}
-              <span translate="no"> gdev_form_validator</span>, <br />
+              <span translate="no"> Veli</span>, <br />
               {t("youCanImplement")}
             </p>
             <div className="my-4 d-flex flex-row gap-3 mobile-flex-column">
@@ -42,21 +49,19 @@ const GdevFormValidatorSection = () => {
               <button
                 className="btn btn-outline-success text-light btn-lg gt-4"
                 onClick={async () => {
-                  const fileUrl =
-                    "https://cdn.jsdelivr.net/npm/@gdev-org/gdev_form_validator@latest/dist/gdev_form_validator.js";
-
-                  try {
+                  const fileUrl = "https://assets.gd3v.com/gd3v/veli.zip";
+                  https: try {
                     const response = await fetch(fileUrl);
                     const blob = await response.blob();
                     const link = document.createElement("a");
                     link.href = URL.createObjectURL(blob);
-                    link.setAttribute("download", "gdev_form_validator.js");
+                    link.setAttribute("download", "veli.js");
                     document.body.appendChild(link);
                     link.click();
                     document.body.removeChild(link);
                     URL.revokeObjectURL(link.href);
                   } catch (error) {
-                    console.error("Error downloading file:", error);
+                    alert("Failed to download file.");
                   }
                 }}
               >
@@ -65,7 +70,7 @@ const GdevFormValidatorSection = () => {
               </button>
             </div>
             <i className="gt-3 text-secondary fw-bold">
-              $ npm i @gdev-org/gdev_form_validator
+              $ npm install @gd3v/veli
             </i>
           </div>
 
@@ -92,10 +97,15 @@ const GdevFormValidatorSection = () => {
                 </span>
               </div>
               <div className="mt-2">
-                <button type="button" className="btn btn-primary gt-4">
+                <a
+                  href={`${formvalidatorDocumentationURL}/try-it-out`}
+                  target="_blank"
+                  type="button"
+                  className="btn btn-primary gt-4"
+                >
                   <span>Live Demo</span>
                   <i className="bi bi-play"></i>
-                </button>
+                </a>
               </div>
             </div>
           </div>

@@ -6,7 +6,11 @@ import SEOHelmet from "./helmet";
 import {useEffect, useState} from "react";
 import {useTranslation} from "react-i18next";
 import LanguageSwitcher from "./languageSwitcher";
-import {companies, formvalidatorDocumentationURL, gd3v_logo} from "../../config";
+import {
+  companies,
+  formvalidatorDocumentationURL,
+  gd3v_logo,
+} from "../../config";
 //create header component
 function Header() {
   const [sideNav, setSideNav] = useState(false);
@@ -20,7 +24,7 @@ function Header() {
     <>
       <nav
         className="header py-2 fixed-top mobile-px-2 border-b-1 "
-        style={{borderColor: "rgb(32, 35, 38)"}}
+        style={{borderColor: "rgb(32, 35, 38)", height: "60px"}}
       >
         <div className="container d-flex flex-row align-items-center justify-content-between gap-5">
           {" "}
@@ -87,7 +91,7 @@ function Header() {
                 translate="no"
                 target="_blank"
               >
-                gdev_form_validator
+                veli
               </a>
             </div>
 
