@@ -44,7 +44,7 @@ export default function Section1() {
             data-aos="fade-down"
             data-aos-duration="2000"
             data-aos-once="true"
-            className="container my-3  d-flex flex-column mobile-h-100 mobile-justify-content-center "
+            className="container my-3  d-flex flex-column mobile-h-100 mobile-justify-content-center mobile-my-0 ipad-my-0"
           >
             <h1
               className="text-white hero_advert_text col-8 mobile-w-100 ipad-w-100 ipad-text-center"
