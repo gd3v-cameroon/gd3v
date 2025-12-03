@@ -46,28 +46,14 @@ const GdevFormValidatorSection = () => {
                 <span>Documentation</span>{" "}
                 <i className="bi bi-chevron-right"></i>
               </a>
-              <button
+              <a
                 className="btn btn-outline-success text-light btn-lg gt-4"
-                onClick={async () => {
-                  const fileUrl = "https://assets.gd3v.com/gd3v/veli.zip";
-                  https: try {
-                    const response = await fetch(fileUrl);
-                    const blob = await response.blob();
-                    const link = document.createElement("a");
-                    link.href = URL.createObjectURL(blob);
-                    link.setAttribute("download", "veli.js");
-                    document.body.appendChild(link);
-                    link.click();
-                    document.body.removeChild(link);
-                    URL.revokeObjectURL(link.href);
-                  } catch (error) {
-                    alert("Failed to download file.");
-                  }
-                }}
+                href="https://assets.gd3v.com/gd3v/veli.zip"
+                download="veli.zip"
               >
                 <span>{t("downloadNow")}</span>{" "}
                 <i className="bi bi-chevron-right"></i>
-              </button>
+              </a>
             </div>
             <i className="gt-3 text-secondary fw-bold">
               $ npm install @gd3v/veli
