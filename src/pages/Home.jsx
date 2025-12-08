@@ -12,6 +12,7 @@ import Partners from "../components/Home/Partners.jsx";
 import Services from "../components/Home/Services.jsx";
 import Inspiration from "../components/Home/Inspiration.jsx";
 import LanguageSwitcher from "../components/common/languageSwitcher.jsx";
+import { Toaster, toast } from 'sonner'
 
 export default function Home() {
   useEffect(() => {
@@ -19,6 +20,7 @@ export default function Home() {
   }, []);
   return (
     <div style={{backgroundColor: "black", overflow: "hidden"}}>
+      <Toaster richColors/>
       <Header />
       <Section1 />
       <Partners />
