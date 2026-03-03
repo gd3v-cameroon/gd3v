@@ -28,7 +28,7 @@
     "framer-motion": "^11.3.7",
     "i18next": "^24.2.2",
     "lottie-react": "^2.4.0",
-    "matrix-js-sdk": "^34.8.0",
+    "matrix-js-sdk": "^40.2.0",
     "prop-types": "^15.8.1",
     "react": "^18.3.1",
     "react-ace": "^12.0.0",
@@ -44,11 +44,11 @@
     "@types/react": "^18.3.3",
     "@types/react-dom": "^18.3.0",
     "@vitejs/plugin-react": "^4.3.1",
-    "eslint": "^8.57.0",
-    "eslint-plugin-react": "^7.34.2",
+    "eslint": "^10.0.1",
+    "eslint-plugin-react": "^7.22.0",
     "eslint-plugin-react-hooks": "^4.6.2",
     "eslint-plugin-react-refresh": "^0.4.7",
     "sass": "^1.78.0",
-    "vite": "^5.3.1"
+    "vite": "^7.3.1"
   }
 }

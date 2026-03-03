@@ -1,3 +1,4 @@
+import Banner from "../components/announcement/eSchuul_announcement.jsx";
 import Header from "../components/common/header.jsx";
 import Section1 from "../components/Home/section1.jsx";
 import Section2 from "../components/Home/section2.jsx";
@@ -19,6 +20,7 @@ export default function Home() {
   }, []);
   return (
     <div style={{backgroundColor: "black", overflow: "hidden"}}>
+      <Banner/>
       <Header />
       <Section1 />
       <Partners />
