@@ -24,7 +24,7 @@ function Header() {
     <>
       <nav
         className="header py-2 fixed-top mobile-px-2 border-b-1 "
-        style={{borderColor: "rgb(32, 35, 38)", height: "60px"}}
+        style={{borderColor: "rgb(32, 35, 38)", height: "90px"}}
       >
         <div className="container d-flex flex-row align-items-center justify-content-between gap-5">
           {" "}
